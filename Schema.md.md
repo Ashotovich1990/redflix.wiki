@@ -16,6 +16,12 @@
 | `year`            | integer   | not null,                      |
 | `maturity_rating` | string    | not null,                      |
 
+## genres 
+| Column            | Data Type | Details                        |
+|-------------------|-----------|--------------------------------|
+| `id`              | integer   | not null, primary key, indexed |
+| `name`            | string    | not null,                      |
+
 ## actors 
 | Column            | Data Type | Details                        |
 |-------------------|-----------|--------------------------------|
