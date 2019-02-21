@@ -22,13 +22,6 @@
 | `id`              | integer   | not null, primary key, indexed |
 | `name`            | string    | not null,                      |
 
-## actors 
-| Column            | Data Type | Details                        |
-|-------------------|-----------|--------------------------------|
-| `id`              | integer   | not null, primary key, indexed |
-| `name`            | string    | not null,                      |
-
-
 ## castings
 | Column            | Data Type | Details                        |
 |-------------------|-----------|--------------------------------|
