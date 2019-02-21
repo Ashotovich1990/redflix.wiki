@@ -25,7 +25,8 @@
 | Column            | Data Type | Details                        |
 |-------------------|-----------|--------------------------------|
 | `id`              | integer   | not null, primary key, indexed |
-| `movie_id`        | integer   | not null, foreign key          |
+| `movie_id`        | integer   | not null, foreign key 
+`` movies id         |
 | `user_id`         | integer   | not null, foreign key          |
 
 ## movies_by_genres 
