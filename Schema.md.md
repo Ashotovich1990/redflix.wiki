@@ -19,8 +19,7 @@
 |-------------------|-----------|--------------------------------|
 | `id`              | integer   | not null, primary key, indexed |
 | `name`            | string    | not null, unique, indexed      |
-| `created_at`      | datetime  | not null                       |
-| `updated_at`      | datetime  | not null                       |
+
 
 ## user-movies-watchlist
 | Column            | Data Type | Details                        |
@@ -28,8 +27,6 @@
 | `id`              | integer   | not null, primary key, indexed |
 | `movie_id`        | integer   | not null, foreign key          |
 | `user_id`         | integer   | not null, foreign key          |
-| `created_at`      | datetime  | not null                       |
-| `updated_at`      | datetime  | not null                       |
 
 ## movies_by_genres 
 
