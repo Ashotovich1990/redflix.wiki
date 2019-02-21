@@ -19,6 +19,7 @@
 |-------------------|-----------|--------------------------------|
 | `id`              | integer   | not null, primary key, indexed |
 | `name`            | string    | not null, unique, indexed      |
+| `genre`           | string    | not null, foreign key.         |
 
 
 ## user-movies-watchlist
@@ -44,5 +45,4 @@
 | `body`            | text      | not null, not null             |
 | `user_id`         | integer   | not null, foreign key, indexed |
 | `movie_id`        | integer   | not null, foreign key, indexed |
-
 
