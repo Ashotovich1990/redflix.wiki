@@ -12,14 +12,29 @@
 |-------------------|-----------|--------------------------------|
 | `id`              | integer   | not null, primary key, indexed |
 | `title`           | string    | not null, unique, indexed      |
-| `description`     | text      | not null, not null             |
+| `description`     | text      | not null,                      |
+| `year`            | integer   | not null,                      |
+| `maturity_rating` | string    | not null,                      |
 
-## genres
+## actors 
 | Column            | Data Type | Details                        |
 |-------------------|-----------|--------------------------------|
 | `id`              | integer   | not null, primary key, indexed |
-| `name`            | string    | not null, unique, indexed      |
-| `genre`           | string    | not null, foreign key.         |
+| `name`            | string    | not null,                      |
+
+## actors 
+| Column            | Data Type | Details                        |
+|-------------------|-----------|--------------------------------|
+| `id`              | integer   | not null, primary key, indexed |
+| `name`            | string    | not null,                      |
+
+
+## castings
+| Column            | Data Type | Details                        |
+|-------------------|-----------|--------------------------------|
+| `id`              | integer   | not null, primary key, indexed |
+| `movie_id`        | integer   | not null, foreign key, indexed |
+| `actor_id`        | integer   | not null, foreign key, indexed |
 
 
 ## user-movies-watchlist
@@ -45,4 +60,3 @@
 | `body`            | text      | not null, not null             |
 | `user_id`         | integer   | not null, foreign key, indexed |
 | `movie_id`        | integer   | not null, foreign key, indexed |
-
