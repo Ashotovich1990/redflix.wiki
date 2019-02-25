@@ -12,22 +12,29 @@ The following routes, defined in App, will render components between NavBar and 
 
 * /
   * Splash
+
 * /login
   * SessionForm
+
 * /signup
   * SessionForm
+
 * /browse
   * GenreIndex
   * GenreIndexItem 
   * movieIndexItem
+
 * /browse/genre/:id
   * GenreIndexItem
   * movieIndexItem
+
 * /browse/watchList
   * GenreIndexItem
   * movieIndexItem
+
 * /search/:searchParams 
   * GenreIndex
   * movieIndexItem
+
 * /watch/:movieId
   * movieIndexItem
