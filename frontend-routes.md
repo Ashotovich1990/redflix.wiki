@@ -16,16 +16,18 @@ The following routes, defined in App, will render components between NavBar and 
   * SessionForm
 * /signup
   * SessionForm
-* /feed
-  * ChirpIndex
-  * ChirpIndexItem
-* /users/:userId
-  * ProfileComponent
-  * ChirpIndex
-  * ChirpIndexItem
-* /chirps/new
-  * ChirpForm
-* /chirps/:chirpId
-  * ChirpShow
-* /chirps/:chirpId/edit
-  * ChirpForm
+* /browse
+  * GenreIndex
+  * GenreIndexItem 
+  * movieIndexItem
+* /browse/genre/:id
+  * GenreIndexItem
+  * movieIndexItem
+* /browse/watchList
+  * GenreIndexItem
+  * movieIndexItem
+* /search/:searchParams 
+  * GenreIndex
+  * movieIndexItem
+* /watch/:movieId
+  * movieIndexItem
