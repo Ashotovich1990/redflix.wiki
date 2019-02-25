@@ -9,16 +9,16 @@ RedFlix, a Netflix clone, is a movie streaming application that allows users to 
 * Users can use a demo login to try the site
 * Users can't use certain features without logging in (watching movies & adding movies to watch-list)
 
-### 3. Display videos (03/01/2018, 2 days)
-
-* Logged in users can watch movies
-* Logged in users can watch movie trailers on the main browse page
-
-### 4. Genres (03/03/2018, 2 days)
+### 3. Genres (03/01/2018, 2 days)
 
 * The main browse page will have movies listed by genres(genre-lists)
 * Logged in users can browse movies by different genres
 * One movies can belong to different genres
+
+### 4. Display videos (03/03/2018, 2 days)
+
+* Logged in users can watch movies
+* Logged in users can watch movie trailers on the main browse page
 
 ### 5. Search (03/05/2018, 1 day)
 
