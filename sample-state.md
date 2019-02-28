@@ -2,11 +2,11 @@
 {
 	entities: {
 		users: {},
-		movies: {},
-                genres: {},
+		movies: { movieID: {movie},
+                genres: { genreId: genreName},
                 actors: {},
                 castings: {},
-                moviesByGenres: {},
+                moviesByGenres: {genreId: {movieID: {movie}},
                 userMoviesWatchlist: {},
                 comments: {},         
 	},
