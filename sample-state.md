@@ -3,10 +3,9 @@
 	entities: {
 		users: {},
 		movies: { movieID: {movie},
-                genres: { genreId: genreName},
+                genres: { genreName:[movies]},
                 actors: {},
                 castings: {},
-                moviesByGenres: {genreId: {movieID: {movie}},
                 userMoviesWatchlist: {},
                 comments: {},         
 	},
