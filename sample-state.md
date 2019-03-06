@@ -2,6 +2,7 @@
 {
 	entities: {
 		users: {},
+                mainMovie: '1',
 		movies: { movieID: {movie},
                 genreLists: { 
                              '0':[1,2,3],
